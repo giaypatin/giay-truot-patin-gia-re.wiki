@@ -1,4 +1,4 @@
-[http://patin.vn/truot-patin.html](Trượt patin) hiện nay đang được khá nhiều người yêu thích, có 2 loại giày trượt patin được nhiều người sử dụng là giày trượt 4 bánh 2 hàng và 4 bánh 1 hàng. Tuy nhiên vì tính chất của một trò chơi mạo hiểm nên khá nhiều người ưa chuộng những đôi giày patin 1 hàng bánh. Cùng đi tìm hiểu về loại giày này để biết tại sao giới trẻ lại yêu thích nó đến vậy nhé.
+[Trượt patin](http://patin.vn/truot-patin.html) hiện nay đang được khá nhiều người yêu thích, có 2 loại giày trượt patin được nhiều người sử dụng là giày trượt 4 bánh 2 hàng và 4 bánh 1 hàng. Tuy nhiên vì tính chất của một trò chơi mạo hiểm nên khá nhiều người ưa chuộng những đôi giày patin 1 hàng bánh. Cùng đi tìm hiểu về loại giày này để biết tại sao giới trẻ lại yêu thích nó đến vậy nhé.
 ![](http://patin.vn/uploads/2/bi-quyet-ban-dau-de-bat-dau-cho-viec-truot-patin-nghe-thuat-thanh-thao.jpg)
 
 # Giày patin 1 hàng bánh – đôi giày đa dụng, hợp thời trang
