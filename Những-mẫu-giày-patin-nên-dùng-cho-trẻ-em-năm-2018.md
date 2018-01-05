@@ -45,3 +45,7 @@ Bạn có thể qua hệ thống Patin.vn shop để mua hàng hoặc liên hệ
 Tại Việt Nam có rất nhiều đơn vị được ủy quyền phân phối các sản phẩm giày trượt patin từ Bắc - Trung - Nam bởi Patin.vn. Khách hàng có thể đến ngay các đơn vị được ủy quyền, các đại lý trực tiếp phân phối các sản phẩm của Patin.vn để mua hàng. Từ những sản phẩm giày patin giá rẻ, đến các sản phẩm giày patin với phân khúc giá tầm trung và cao cấp của các thương hiệu nổi tiếng trên thế giới.
 
 _Hi vọng bài viết cung cấp được cho bạn những thông tin hữu ích về những mẫu giày trượt patin nên dùng cho trẻ em năm 2018. Giúp bạn chọn mua được một đôi giày trượt patin ưng ý cho bé yêu nhà mình._
+
+PATIN Store
+Hotline:0933.288.233
+Website: http://patin.vn/
